@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 - 小红书数据分析助手</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.8; color: #333; background: #fafafa; }
+  .container { max-width: 800px; margin: 0 auto; padding: 40px 24px; }
+  h1 { font-size: 28px; margin-bottom: 8px; color: #ff2442; }
+  .subtitle { color: #999; margin-bottom: 32px; font-size: 14px; }
+  h2 { font-size: 20px; margin-top: 32px; margin-bottom: 12px; color: #222; border-left: 4px solid #ff2442; padding-left: 12px; }
+  h3 { font-size: 16px; margin-top: 20px; margin-bottom: 8px; color: #444; }
+  p { margin-bottom: 12px; }
+  ul { margin-left: 24px; margin-bottom: 16px; }
+  li { margin-bottom: 6px; }
+  .en { color: #888; font-size: 13px; font-style: italic; }
+  .highlight { background: #fff3f5; border: 1px solid #ffe0e6; border-radius: 8px; padding: 16px; margin: 16px 0; }
+  .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #eee; color: #999; font-size: 13px; }
+  code { background: #f0f0f0; padding: 2px 6px; border-radius: 3px; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>隐私政策 / Privacy Policy</h1>
+<p class="subtitle">生效日期 / Effective Date: 2026-06-20<br>
+扩展名称 / Extension Name: 小红书数据分析助手 (XHS Data Analyzer)<br>
+联系邮箱 / Contact: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+
+<div class="highlight">
+<strong>核心承诺 / Core Promise：</strong>本扩展不收集、不上传、不共享任何用户个人信息。所有数据处理均在用户本地浏览器中完成。<br>
+<span class="en">This extension does not collect, upload, or share any personal user information. All data processing happens locally in the user's browser.</span>
+</div>
+
+<h2>1. 数据收集 / Data Collection</h2>
+<p>本扩展 <strong>不收集任何用户个人信息</strong>。</p>
+<p class="en">The extension does not collect any personally identifiable information from users.</p>
+
+<h2>2. 数据处理方式 / How Data Is Handled</h2>
+<p>本扩展仅在用户主动打开小红书（xiaohongshu.com）笔记页或博主页时，读取当前页面可见 DOM 中已公开显示的文本与元素，用于辅助分析笔记与博主数据。</p>
+<p class="en">The extension only reads already-visible DOM text and elements on Xiaohongshu note and profile pages that the user has explicitly visited.</p>
+<ul>
+  <li>不调用任何外部服务器 / No external servers are called</li>
+  <li>不上传、不分析、不共享用户浏览数据 / User browsing data is never uploaded, analyzed, or shared</li>
+  <li>不与任何第三方服务通信 / No third-party services are contacted</li>
+  <li>不在后台采集用户浏览历史 / Browsing history is never collected in the background</li>
+</ul>
+
+<h2>3. 本地存储 / Local Storage</h2>
+<p>本扩展仅使用 <code>chrome.storage.local</code> 存储用户主动触发的导出历史记录，用于在弹窗中回显"导出历史"。这些记录仅保存在用户本地浏览器中，不会上传到任何服务器。用户可以在弹窗中点击"清空"随时删除。</p>
+<p class="en">The extension only uses chrome.storage.local to store export history records that the user explicitly triggers. These records are stored locally and never uploaded. Users can clear them at any time.</p>
+
+<h2>4. 权限说明 / Permissions</h2>
+<ul>
+  <li><code>storage</code>：保存导出历史 / to save export history</li>
+  <li><code>activeTab</code>：读取当前页面可见 DOM / to extract visible DOM data from the current page</li>
+  <li><code>https://*.xiaohongshu.com/*</code>：仅在小红书页面注入内容脚本 / to inject content scripts only on Xiaohongshu pages</li>
+</ul>
+
+<h2>5. 第三方服务 / Third-Party Services</h2>
+<p>本扩展 <strong>不使用</strong> 任何第三方分析、广告、追踪服务。</p>
+<p class="en">The extension does not use any third-party analytics, advertising, or tracking services.</p>
+
+<h2>6. 用户控制 / User Control</h2>
+<p>用户可以随时：</p>
+<ul>
+  <li>在 <code>chrome://extensions</code> 中禁用或卸载本扩展</li>
+  <li>在弹窗中清空导出历史</li>
+  <li>停止打开小红书页面，扩展将不再运行</li>
+</ul>
+
+<h2>7. 政策更新 / Updates</h2>
+<p>本隐私政策可能随版本更新而变化。更新后的版本将随扩展发布并在开源仓库同步公开。</p>
+<p class="en">This privacy policy may change with new versions of the extension. Updated versions will be published in the open-source repository.</p>
+
+<div class="footer">
+  <p>© 2026 XHS Data Analyzer. 本扩展与小红书官方无关联。</p>
+</div>
+
+</div>
+</body>
+</html>
